@@ -1,10 +1,23 @@
 the purpose of this project is to generate fields map from struct.
+
+
+# mongodb(default)
 ```
-    tagI1 := Define("../")
-    err := tagI1.Generate()
-    if err != nil {
-        logrus.Error(err)
-        return
-    }
-    fmt.Sprintf("%v", tagI1)
+	err := Define("../", WithMongodb()).Generate()
+	if err != nil {
+		logrus.Error(err)
+		return
+	}
+	logrus.Info("success")
+```
+
+# postgreSQL
+
+```
+ 	err := Define("../",WithPostgre()).Generate()
+	if err != nil {
+		logrus.Error(err)
+		return
+	}
+	logrus.Info("success")
 ```
