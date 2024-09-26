@@ -5,7 +5,7 @@ the purpose of this project is to generate fields map from struct.
 # Supported database
 ## mongodb(default)
 ```
-	err := Define("../", WithMongodb()).Generate()
+	err := Define().Generate()
 	if err != nil {
 		logrus.Error(err)
 		return
@@ -16,7 +16,17 @@ the purpose of this project is to generate fields map from struct.
 ## postgreSQL
 
 ```
- 	err := Define("../",WithPostgre()).Generate()
+	err := Define(WithPostgre()).Generate()
+	if err != nil {
+		logrus.Error(err)
+		return
+	}
+	logrus.Info("success")
+```
+
+# set dir 
+```
+	err := Define(WithDir("../")).Generate()
 	if err != nil {
 		logrus.Error(err)
 		return
