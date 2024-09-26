@@ -1,7 +1,9 @@
-- the purpose of this project is to generate fields map from struct.
+# Purpose of project
+the purpose of this project is to generate fields map from struct.
 
 
-# mongodb(default)
+# Supported database
+## mongodb(default)
 ```
 	err := Define("../", WithMongodb()).Generate()
 	if err != nil {
@@ -11,7 +13,7 @@
 	logrus.Info("success")
 ```
 
-# postgreSQL
+## postgreSQL
 
 ```
  	err := Define("../",WithPostgre()).Generate()
